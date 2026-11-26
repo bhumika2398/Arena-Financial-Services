@@ -69,7 +69,7 @@ export function Footer() {
           <ul className="flex flex-col gap-3.5 text-sm text-deep-200">
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary-300" />
-              Oxford Chambers, Rustum Bagh, Old Airport Road, Bengaluru 560017
+              {SITE.address.full}
             </li>
             <li className="flex items-start gap-3">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-primary-300" />
@@ -90,7 +90,7 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Clock className="h-4 w-4 shrink-0 text-primary-300" />
-              {SITE.hours}
+              {SITE.hoursLong}
             </li>
           </ul>
         </div>

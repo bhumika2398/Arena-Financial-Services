@@ -19,7 +19,7 @@ const BASE_LIST = [
   "Last 2 years audited financials",
   "Last 12 months bank statements",
 ];
-export const CATCH_ALL_DOCUMENT = "Few other documents as per the Banks/NBFCs";
+export const CATCH_ALL_DOCUMENT = "A few other documents, as required by the bank/NBFC";
 /** "Base list plus ...": the base list, the page's extra items, then the catch-all line last. */
 const baseList = (...extra: string[]) => [...BASE_LIST, ...extra, CATCH_ALL_DOCUMENT];
 export const BUSINESS_DOCUMENTS = baseList();
@@ -60,10 +60,6 @@ export const serviceContent: ServiceContent[] = [
       "Offers compared across multiple banks and NBFCs",
       "Eligibility assessed on GST, ITR and banking",
     ],
-    glance: [
-      { label: "Tenure", value: "1 to 4 years" },
-      { label: "Security", value: "None: no property, guarantor or hypothecation" },
-    ],
     documents: baseList("Existing loan sanction letters and loan statements (if any)"),
   },
   {
@@ -81,9 +77,6 @@ export const serviceContent: ServiceContent[] = [
       "No fixed EMIs: repay and redraw any time within the limit",
       "Limits are usually renewed every 12 months",
     ],
-    glance: [
-      { label: "Security", value: "Secured (property, stock, receivables) or unsecured OD" },
-    ],
     documents: baseList(
       "Stock and debtors statement",
       "Projected turnover / CMA data (for larger limits)",
@@ -93,20 +86,16 @@ export const serviceContent: ServiceContent[] = [
   },
   {
     slug: "short-term-finance",
-    metaTitle: "Short Term Finance",
+    metaTitle: "Short-Term Finance",
     metaDescription:
       "Quick, unsecured funding for up to 10 months to bridge an urgent cash gap.",
-    what: "Quick, unsecured funding for up to 10 months to bridge an urgent cash gap: a large order, a tax or supplier payment, or the wait for a bank loan to be disbursed. Arranged through Arena's network of Investors",
-    suits: "Businesses with an urgent fund requirement that need funds for a short period.",
+    what: "Quick, unsecured funding for up to 10 months to bridge an urgent cash gap: a large order, a tax or supplier payment, or the wait for a bank loan to be disbursed. Arranged through Arena's network of investors.",
+    suits: "Businesses that need funds urgently for a short period.",
     features: [
       "Up to 10 months",
-      "Credit from leading lenders",
+      "Funding from our network of private investors",
       "Built for urgent fund requirements",
-      "Time sensitivity is our top priority",
-    ],
-    glance: [
-      { label: "Tenure", value: "Up to 10 months" },
-      { label: "Security", value: "Unsecured" },
+      "Fast turnaround for urgent needs",
     ],
     documents: BUSINESS_DOCUMENTS,
     note: "Final approval, loan amount and cost are decided by the lender or financier.",
@@ -125,9 +114,6 @@ export const serviceContent: ServiceContent[] = [
       "Also available as an overdraft (dropline OD), where interest is charged only on the amount used",
       "No prepayment charges on floating-rate loans to individuals and micro and small enterprises sanctioned from 1 January 2026, as per RBI rules. Other cases as per the lender.",
     ],
-    glance: [
-      { label: "Security", value: "Property you own" },
-    ],
     documents: baseList(
       "Title deed and chain documents",
       "Approved building plan",
@@ -142,16 +128,12 @@ export const serviceContent: ServiceContent[] = [
       "Term loans with a fixed repayment schedule for machinery and expansion.",
     what: "A loan from a bank or NBFC for a fixed amount and tenure, repaid in EMIs. It is used to buy new or used machinery and equipment, or to expand capacity. The machinery bought is usually the security.",
     suits:
-      "Manufacturing and service businesses buying machinery or expanding, that can bring in their own share (margin) of the cost.",
+      "Manufacturing and service businesses buying machinery or expanding capacity, and able to bring in their own share (margin) of the cost.",
     features: [
       "Fixed amount and set repayment schedule",
       "Fixed or floating interest rate",
       "Repaid over 1 to 7 years for machinery (longer for expansion term loans)",
       "Machinery loans may qualify for CGTMSE cover, so no extra collateral may be needed",
-    ],
-    glance: [
-      { label: "Tenure", value: "1 to 7 years for machinery" },
-      { label: "Security", value: "The machinery bought, usually" },
     ],
     documents: baseList(
       "Quotation or proforma invoice of the machinery",
@@ -172,14 +154,21 @@ export const serviceContent: ServiceContent[] = [
       "Repayment matched to projected cash flows",
       "Help preparing the project report and CMA data",
     ],
-    documents: baseList(
+    documents: [
+      "KYC of the business and promoters",
+      "Business registration / Udyam certificate",
+      "Last 12 months GST returns (for existing businesses)",
+      "Last 2 years ITR with computation (for existing businesses)",
+      "Last 2 years audited financials (for existing businesses)",
+      "Last 12 months bank statements (for existing businesses)",
       "Detailed project report (DPR)",
       "CMA data / projections",
       "Quotations for machinery and civil work",
       "Land or lease documents",
       "Approvals and licences",
       "Proof of promoter contribution",
-    ),
+      CATCH_ALL_DOCUMENT,
+    ],
   },
   {
     slug: "cgtmse-loans",
@@ -194,15 +183,10 @@ export const serviceContent: ServiceContent[] = [
       "Backed by a credit guarantee given to the lender",
       "Offered through participating lenders",
       "Eligibility and limits are set by the scheme and the lender",
-      "An annual guaranteed fee is charged on the guaranteed amount; your advisor will explain it upfront.",
+      "An annual guarantee fee is charged on the guaranteed amount; your advisor will explain it upfront.",
     ],
     documents: BUSINESS_DOCUMENTS,
     documentsExtra: "Udyam registration certificate is required for this scheme.",
-    glance: [
-      { label: "Loan amount", value: "Up to Rs 10 crore" },
-      { label: "Tenure", value: "As per lender" },
-      { label: "Security", value: "No collateral (government-backed guarantee)" },
-    ],
     draft: "DRAFT - client to review: Whole page newly written.",
   },
   {
@@ -211,7 +195,7 @@ export const serviceContent: ServiceContent[] = [
     metaDescription:
       "Turn unpaid invoices into working capital through bill and invoice discounting.",
     what: "With bill or invoice discounting, a lender advances you money against your unpaid invoices instead of you waiting for your customer to pay. It turns money tied up in receivables into working capital. You usually receive a large share of the invoice value upfront. For invoices raised on large companies and PSUs, this can also be done through RBI-regulated TReDS platforms.",
-    suits: "MSMEs that supply to larger companies, PSUs or government departments on 30 to 180 day credit terms.",
+    suits: "MSMEs that supply to larger companies, PSUs or government departments on 30- to 180-day credit terms.",
     features: [
       "Turns unpaid invoices into working capital",
       "Funding is linked to your sales invoices",
@@ -238,6 +222,7 @@ export const serviceContent: ServiceContent[] = [
       "Tender document, work order or purchase order",
       "Beneficiary's BG format (if any)",
     ),
+    note: "Final approval, limit and commission are decided by the lender.",
     draft: "DRAFT - client to review: Whole page newly written.",
   },
   {

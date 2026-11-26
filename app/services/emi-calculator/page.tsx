@@ -18,7 +18,7 @@ export default function EmiCalculatorPage() {
             EMI Calculator
           </span>
           <h1 className="mt-2 max-w-3xl text-balance font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
-            Plan Your Repayment Before You Borrow
+            Plan your repayment before you borrow
           </h1>
           <p className="mt-3 max-w-2xl text-lg text-deep-200">
             Adjust the loan amount, interest rate, and tenure to instantly see

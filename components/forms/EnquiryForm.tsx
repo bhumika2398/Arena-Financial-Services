@@ -100,7 +100,7 @@ export function EnquiryForm() {
         ) : (
           <form onSubmit={handleSubmit(onSubmit)} noValidate className="flex flex-col gap-4">
             <div className="grid gap-4 sm:grid-cols-2">
-              <Field label="Name" error={errors.name?.message}>
+              <Field label="Name*" error={errors.name?.message}>
                 <input type="text" autoComplete="name" {...register("name")} className={inputClass} />
               </Field>
               <Field label="Mobile number*" error={errors.mobile?.message}>
@@ -159,7 +159,7 @@ export function EnquiryForm() {
                 className="mt-0.5 h-5 w-5 shrink-0 rounded-[4px] border-deep-300 text-primary-600 focus:ring-primary-600"
               />
               <span>
-                By accepting here you agree to Arena Financial Services&apos; Borrower Consent,{" "}
+                By ticking this box, you agree to Arena Financial Services&apos;{" "}
                 <Link href="/privacy-policy" className={linkClass}>
                   Privacy Policy
                 </Link>{" "}

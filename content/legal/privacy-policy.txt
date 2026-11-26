@@ -1,11 +1,11 @@
 PRIVACY POLICY
 1 INTRODUCTION
 
-• This Privacy Policy explains what we do with your personal data when you visit our platform, website or landing page, when your organization registers as member of our platform and when we provide services to your organization through our platform, website or landing page.
+• This Privacy Policy explains what we do with your personal data when you visit our platform, website or landing page, when your organisation registers as a member of our platform and when we provide services to your organisation through our platform, website or landing page.
 • It describes how we collect, use and process your personal data, and how, in doing so, we comply with our legal obligations to you. Your privacy is important to us, and we are committed to protecting and safeguarding your rights.
-• For the purpose of applicable data protection legislation (including but not limited to the General Data Protection Regulation (Regulation (EU) 2016/679) (the "GDPR") and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (the ‘Sensitive Information Rules’) the company responsible for your personal data ("Arena Financial Services" or "us") is situated at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017, India.
+• For the purpose of applicable data protection legislation (including but not limited to the Digital Personal Data Protection Act, 2023 (the "DPDP Act") and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (the 'Sensitive Information Rules') the company responsible for your personal data ("Arena Financial Services" or "us") is situated at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017, India.
 • In order to comply with the requirements of the Sensitive Information Rules, this Privacy Policy provides you with details of the SPDI that we may need to collect from you (including the purpose of the collection, the intended recipients of it and associated contact details).
-• If you have any questions about this Privacy Policy, or if you would like to discuss anything, please contact Arena Financial Services (ceo@arenafinance.in). If you agree to provide your consent to the collection and use of SPDI as set out, then please provide your consent by accepting digitally the terms of this Privacy Policy and Arena Financial Services’s Borrower Consent.
+• If you have any questions about this Privacy Policy, or if you would like to discuss anything, please contact Arena Financial Services (ceo@arenafinance.in). If you agree to provide your consent to the collection and use of SPDI as set out, then please provide your consent by accepting digitally the terms of this Privacy Policy and Arena Financial Services' Borrower Consent.
 • If you do not agree to provide your consent, Arena Financial Services may not be able to process your loan application.
 • We may amend this Privacy Policy from time to time. Please visit this page if you want to stay up to date as we will post any changes here. If you are dissatisfied with any aspect of our Privacy Policy, you may have legal rights which we have described below where relevant.
 
@@ -13,13 +13,13 @@ PRIVACY POLICY
 
 2 WHAT KIND OF PERSONAL INFORMATION DO WE COLLECT?
 
-If your organization registers to use the Services provided on our platform, we need to collect and use information about you or individuals at your organization in relation to your loan application, in the course of providing you with our Services. This information is likely to include information which is classified as Sensitive Personal Data or Information (‘SPDI’) under the Sensitive Information Rules.
+If your organisation registers to use the Services provided on our platform, we need to collect and use information about you or individuals at your organisation in relation to your loan application, in the course of providing you with our Services. This information is likely to include information which is classified as Sensitive Personal Data or Information ('SPDI') under the Sensitive Information Rules.
 
-Depending on the relevant circumstances, we may collect some or all the information listed below to help us with this:
+Depending on the relevant circumstances, we may collect some or all of the information listed below to help us with this:
 
-• Names of directors, executives or founders of your organization.
+• Names of directors, executives or founders of your organisation.
 
-• Business activities of directors, executives, or founders at your organization.
+• Business activities of directors, executives, or founders at your organisation.
 
 • Login details.
 
@@ -51,7 +51,7 @@ We collect your personal data in three primary ways:
 3. Personal information we collect automatically.
 
 Personal data you give to us
-• Where your organisation registers with our platform; or;
+• Where your organisation registers with our platform; or
 • Where your organisation uploads information about itself to our platform.
 
 Personal data we receive from other sources
@@ -59,7 +59,7 @@ Personal data we receive from other sources
 Personal data we collect automatically
 • When you visit our platform, we collect technical information, including the Internet protocol (IP) address used to connect your computer to the Internet, your login information, browser type and version, time zone setting, browser plug-in types and versions, operating system and platform.
 
-4 WHY WE USE YOUR PERSONAL DATA?
+4 WHY DO WE USE YOUR PERSONAL DATA?
 
 We collect and use your personal data for a number of reasons, including:
 
@@ -75,34 +75,32 @@ We collect and use your personal data for a number of reasons, including:
 
 • To notify you about changes to the products and services that we offer and to directly market these products and services to you. We may periodically send promotional emails about new products, special offers or other information which we think you may find interesting using the email address which you have provided.
 
-• To contact you via email, facsimile, phone or text message, to deliver certain services or information you have requested.
+• To contact you via email, phone or text message, to deliver certain services or information you have requested.
 
 • To administer our platform for internal operations, including troubleshooting, data analysis, testing, research and statistical and survey purposes.
 
-• To assist you in assessment suitability for a loan application, in particular to:
+• To assist you in assessing your suitability for a loan, in particular to:
 
    * conduct a credit assessment on you;
 
-   * comply with Arena Financial Services's Know-Your-Client ("KYC") procedures;
+   * comply with Arena Financial Services' Know-Your-Client ("KYC") procedures;
 
    * comply with any potential lender's KYC procedures;
 
    * comply with any potential lender's documentation requirements in relation to loan approval.
 
-• From time to time, we may also use your information to contact you for market research purposes. We may contact you by email, phone, fax or mail. We may use the information to customize the platform or website according to your interests.
+• From time to time, we may also use your information to contact you for market research purposes. We may contact you by email, phone or mail. We may use the information to customise the platform or website according to your interests.
 
 5 WHO DO WE SHARE YOUR PERSONAL DATA WITH?
 
 We will share your personal data primarily to ensure we provide you with the most efficient and effective services to you. Unless you specify otherwise, we may share your information with any of the following groups:
-• Lenders that can login in to our platform to download reports on your organisation;
 • Lenders who will consider your loan application;
 • Borrowers, who may be provided with the contact details of someone at the lending organisation;
-• Any members of our group company where this is necessary to complete Arena Financial Services’s credit assessment analysis and processes, and in accordance with laws on data transfers;
+• Any members of our group company where this is necessary to complete Arena Financial Services' credit assessment analysis and processes, and in accordance with laws on data transfers;
 • Any members of our group company where this is otherwise necessary, and in accordance with laws on data transfers;
 • Tax, audit, or other authorities, when we believe that the law or other regulation requires us to share this data (for example, because of a request by a tax authority or in connection with any anticipated litigation);
 • Third party service providers who perform functions on our behalf (including external consultants and professional advisers such as auditors and accountants, technical support functions and IT consultants carrying out testing and development work on our business technology systems);
-• Third party outsourced IT providers where we have an appropriate data processing agreement (or similar protections) in place;
-• Other third parties who have an association with you (for example, suppliers to your industry) who may wish to provide you with direct marketing information about their products and services; and
+• Third party outsourced IT providers where we have an appropriate data processing agreement (or similar protections) in place; and
 • If Arena Financial Services merges with or is acquired by another business or company in the future, we may share your personal data with the new owners of the business or company (and provide you with notice of this disclosure).
 
 6 HOW DO WE SAFEGUARD YOUR PERSONAL DATA?
@@ -153,18 +151,18 @@ You have the right to request that we rectify any inaccurate or incomplete perso
 
 Right of data portability
 
-If you wish, you have the right to transfer your personal data between service providers. In effect, this means that you can transfer the details we hold on you to another third party. To allow you to do so, we will provide you with your data in a commonly used machine- readable format so that you can transfer the data. Alternatively, we may directly transfer the data for you.
+If you wish, you have the right to transfer your personal data between service providers. In effect, this means that you can transfer the details we hold on you to another third party. To allow you to do so, we will provide you with your data in a commonly used machine-readable format so that you can transfer the data. Alternatively, we may directly transfer the data for you.
 
 Right to complain
 
 You also have the right to lodge a complaint with your local supervisory authority. You can also lodge a complaint with Arena Financial Services at:
-• Grievances Officer: Sanjay Tiwari
+• Grievance Officer: Sanjay Tiwari
 • Phone: +91 99727 18696
 • Email: ceo@arenafinance.in
 
 9 WHO IS RESPONSIBLE FOR PROCESSING YOUR PERSONAL DATA?
 
-Arena Financial Services is responsible for processing your personal data. Arena Financial Services is Firm located at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017, India.
+Arena Financial Services is responsible for processing your personal data. Arena Financial Services is a firm located at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017, India.
 
 Your information will be stored by Arena Financial Services and/or its affiliated technology partners via secure database.
 
@@ -181,9 +179,9 @@ We believe that our use of your personal information is within a number of our l
 • To administer our platform for internal operations, including troubleshooting, data analysis, testing, research, and statistical and survey purposes
 • To help us understand you better and provide you with better, more relevant services
 • To ensure that our systems run smoothly
-• To help us keep our systems secure and prevent unauthorized access or cyber attacks
+• To help us keep our systems secure and prevent unauthorised access or cyber attacks
 • To drive commercial value
-We don't think that any of the activities set out above will prejudice you in any way. However, you do have the right to object to us processing your personal information on this basis. We have set out details regarding how you can go about doing this in the "Access, Correction and Inquires" section below.
+We don't think that any of the activities set out above will prejudice you in any way. However, you do have the right to object to us processing your personal information on this basis. We have set out details regarding how you can go about doing this in the "What are my rights?" section above.
 Where you give us your consent to process your personal data
 We are allowed to use your personal information where you have specifically consented. In order for your consent to be valid:
 • It has to be given freely, without us putting you under any type of pressure;
@@ -191,7 +189,7 @@ We are allowed to use your personal information where you have specifically cons
 • You should only be asked to consent to one thing at a time – we therefore avoid "bundling" consents together so that you don't know exactly what you're agreeing to; and
 • You need to take positive and affirmative action in giving us your consent – for example, we could provide a tick box for you to check so that this requirement is met in a clear and unambiguous fashion.
 We seek your consent when you register to use our platform or website. Before giving your consent you should make sure that you read any accompanying information provided by us so that you understand exactly what you are consenting to.
-You have the right to withdraw your consent at any time, and details of how to do so can be found above in the "Right to withdraw consent" section above.
+You have the right to withdraw your consent at any time, and details of how to do so can be found above in the "Right to withdraw consent" section.
 Where processing your personal data is necessary for us to carry out our obligations under our contract with you
 
 We are allowed to use your personal information when it is necessary to do so for the performance of our contract with you.

@@ -15,7 +15,7 @@ export const services: Service[] = [
   },
   {
     slug: "short-term-finance",
-    title: "Short Term Finance",
+    title: "Short-Term Finance",
     description: "Quick, short-duration funding to bridge working capital gaps.",
     group: "business",
   },
@@ -93,7 +93,7 @@ export const partners: string[] = [
   "Tata Capital",
   "Poonawalla Fincorp",
   "SMFG India Credit",
-  "Capital Float",
+  "axio",
   "Arohan",
   "ITI Capital",
 ];

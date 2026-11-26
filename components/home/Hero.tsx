@@ -6,13 +6,14 @@ import { HeroArcs } from "@/components/home/HeroArcs";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SITE } from "@/lib/site";
+import { Fragment } from "react";
 
 const WORDS = ["Funding", "that", "helps", "your", "business", "grow"];
 
 const FACTS = [
   { lead: "Founded", strong: String(SITE.founded), tail: "" },
   { lead: "", strong: "35+", tail: "Banks & NBFCs" },
-  { lead: "", strong: "Business-loan", tail: "specialists" },
+  { lead: "", strong: "Secured & Unsecured Loan / Debt", tail: "Specialists" },
   { lead: "", strong: "Bengaluru", tail: "based" },
 ];
 
@@ -41,7 +42,8 @@ export function Hero() {
 
           <h1 className="max-w-2xl text-balance font-display text-5xl font-bold leading-none tracking-tight text-white sm:text-6xl lg:text-7xl">
             {WORDS.map((w, i) => (
-              <span key={w} className={"relative inline-block align-bottom " + (w === "business" ? "mr-[0.45em]" : "mr-[0.25em]")}>
+              <Fragment key={w}>
+              <span className={"relative inline-block align-bottom " + (w === "business" ? "mr-[0.2em]" : "")}>
                 <span className="inline-block overflow-hidden pb-[0.1em] leading-[1.08]">
                   <motion.span
                     className={"inline-block " + (w === "grow" ? "text-primary-300" : "")}
@@ -70,6 +72,8 @@ export function Hero() {
                   </svg>
                 ) : null}
               </span>
+              {i < WORDS.length - 1 ? " " : null}
+              </Fragment>
             ))}
           </h1>
 
@@ -77,7 +81,7 @@ export function Hero() {
             {...rise(0.6)}
             className="max-w-2xl border-l-4 border-primary-400 pl-4 font-display text-xl font-bold leading-snug text-white sm:text-2xl lg:text-3xl"
           >
-            Business finance made simple: <span className="text-primary-300">clear advice, the right lender, one point of contact</span>
+            Clear advice, <span className="text-primary-300">the right lender, one point of contact.</span>
           </motion.p>
 
           <motion.p {...rise(0.7)} className="max-w-xl text-lg leading-relaxed text-deep-100">

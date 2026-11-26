@@ -4,7 +4,7 @@ TERMS OF USE
 
 1.                  OVERVIEW
 
-1.1         These terms and conditions, together with the documents referred to in them (the "Terms") govern your access to and use of our online platform at  (“Our Platform"), whether as a guest or a registered user.
+1.1         These terms and conditions, together with the documents referred to in them (the "Terms") govern your access to and use of our online platform at arenafinance.in ("Our Platform"), whether as a guest or a registered user.
 
  
 
@@ -26,19 +26,19 @@ b.   In the case of registered users, the consent and terms that you have entere
 
 1.3        By accessing or using our Platform, you acknowledge and agree to be bound by these Terms. If you do not agree to these Terms, you must not access or use our Platform.
 
-1.4      Use of the Platform is available only to persons who can enter legally binding contracts under the Indian Contract Act, 1872. Persons who are “incompetent to contract” within the meaning of the Indian Contract Act, 1872 including minors, undischarged insolvents and persons of unsound mind are not eligible to use the Website. Any person under the age of 21 shall not register as a user on the Platform and shall not transact on or use the Platform. Arena Financial Services reserves the right to terminate any person’s membership and/or refuse to provide such person with access to the Platform if it is discovered that such person is not eligible to use the Platform.
+1.4      Use of the Platform is available only to persons who can enter legally binding contracts under the Indian Contract Act, 1872. Persons who are "incompetent to contract" within the meaning of the Indian Contract Act, 1872 including minors, undischarged insolvents and persons of unsound mind are not eligible to use the Platform. Any person under the age of 21 shall not register as a user on the Platform and shall not transact on or use the Platform. Arena Financial Services reserves the right to terminate any person's membership and/or refuse to provide such person with access to the Platform if it is discovered that such person is not eligible to use the Platform.
 
-1.6       In the event you register as a user on our Platform on behalf of an incorporated entity, it is presumed that you have been authorised by the entity and your use of the Platform shall bind the entity with respect to these Terms.
+1.5       In the event you register as a user on our Platform on behalf of an incorporated entity, it is presumed that you have been authorised by the entity and your use of the Platform shall bind the entity with respect to these Terms.
 
 2.                  CORPORATE INFORMATION
-(1) Our Platform is operated by  Arena Financial Services located at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017 (‘Arena Financial Services’, ‘we’ or ‘us’).
+(1) Our Platform is operated by  Arena Financial Services located at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017 ('Arena Financial Services', 'we' or 'us').
 
  
 
 3.                  CHANGES TO THESE TERMS
 3.1    We may amend these Terms from time to time by amending this page. Every time you wish  to  use our Platform, please check this page to take notice of any changes we made. You are       responsible at all times for complying with the current version of these Terms.
 
-            3.2    These Terms were most recently updated on 30 SEPT 2020.
+            3.2    These Terms were most recently updated on 26 November 2026.
 
  
 
@@ -56,14 +56,14 @@ b.   In the case of registered users, the consent and terms that you have entere
 5.                  ACCOUNT AND PASSWORD
             5.1   If you choose, or you are provided with, a user identification code, one-time passcode, password or any other piece of information as part of our security procedures, you must treat such  information as confidential. You must not disclose it to any third party.
 
-5.2    We reserve the right to disable any user identification code or password, whether chosen by you or allocated by us, at any time, if in our reasonable opinion you have failed to comply with any of the provisions of these Terms [or the User Agreement].
+5.2    We reserve the right to disable any user identification code or password, whether chosen by you or allocated by us, at any time, if in our reasonable opinion you have failed to comply with any of the provisions of these Terms.
 
  
 
 6.                  INTELLECTUAL PROPERTY RIGHTS
             6.1    You acknowledge and agree that we are the sole owner or the licensee of all intellectual  property rights (including copyright and database rights) in our Platform, and in all the content published on it and any selection or arrangement of such content. Those works are protected by copyright laws and treaties around the world. All rights not expressly granted to you under these Terms are reserved by us (and/or our licensors).
 
-6.2     We hereby grant you a personal, limited, non-exclusive, revocable, non-sub licensable and non-transferable right to access and use our Platform for your own personal, domestic, non- business purposes.
+6.2     We hereby grant you a personal, limited, non-exclusive, revocable, non-sublicensable and non-transferable right to access and use our Platform for your own business purposes.
 
           6.3      You will not:
 
@@ -107,7 +107,7 @@ iv.               any equipment or network or software owned or used by any thir
 8.                  UPLOADING CONTENT
 8.1     Whenever you make use of a feature that allows you to upload content to our Platform, or to make contact with other users of our Platform, you shall have sole responsibility for and hereby warrant the accuracy, quality, integrity, legality, non-infringement of any third party intellectual property rights, reliability and appropriateness of all content or data which is uploaded to our Platform. You shall indemnify us for any breach of this warranty. We shall not be responsible, or liable to any third party, for the content posted by you or any other user of our Platform.
 
-           8.2       Any content you upload to our Platform will be considered non-confidential and non-proprietary. Save as otherwise specified in these Terms, all intellectual property rights in the content you upload on our Platform shall remain vested in you (or your relevant licensors).You hereby grant us a perpetual, worldwide, royalty free, non-exclusive, transferable licence to use, store, modify, copy, distribute, display, and prepare derivative works of such content.You hereby warrant to us that you have the full requisite power and authority to grant us such usage rights in the content you upload to our Platform.
+           8.2       Any content you upload to our Platform will be considered non-confidential and non-proprietary. Save as otherwise specified in these Terms, all intellectual property rights in the content you upload on our Platform shall remain vested in you (or your relevant licensors). You hereby grant us a perpetual, worldwide, royalty free, non-exclusive, transferable licence to use, store, modify, copy, distribute, display, and prepare derivative works of such content. You hereby warrant to us that you have the full requisite power and authority to grant us such usage rights in the content you upload to our Platform.
 
 8.3       You shall be responsible for obtaining and maintaining all licences required for the use of content you upload to our Platform, including payment of all associated licence fees and other costs.
 
@@ -122,7 +122,7 @@ iv.               any equipment or network or software owned or used by any thir
 
 9.2           You are responsible for configuring your information technology, computer programmes and platform in order to access our Platform. You should use your own virus protection software.
 
-            9.3           You must not misuse our Platform by knowingly introducing viruses, trojans, worms, logic bombs or other material that is malicious or technologically harmful. You must not attempt to gain unauthorised access to our Platform, the server on which our Platform is stored or any server, computer or database connected to our Platform. You must not attack our Platform via a denial-of-service attack or a distributed denial-of service attack. We will report any such breach to the relevant law enforcement authorities and we will co-operate with those authorities by disclosing your identity to them. In the event of such a breach, your right to use our Platform will cease immediately.
+            9.3           You must not misuse our Platform by knowingly introducing viruses, trojans, worms, logic bombs or other material that is malicious or technologically harmful. You must not attempt to gain unauthorised access to our Platform, the server on which our Platform is stored or any server, computer or database connected to our Platform. You must not attack our Platform via a denial-of-service attack or a distributed denial-of-service attack. We will report any such breach to the relevant law enforcement authorities and we will co-operate with those authorities by disclosing your identity to them. In the event of such a breach, your right to use our Platform will cease immediately.
 
  
 
@@ -178,9 +178,9 @@ iv.               any equipment or network or software owned or used by any thir
 
      e.       any indirect or consequential loss or damage.
 
-13.6       In no event shall Arena Financial Services, its directors, employees or agents, be liable for any special, incidental, indirect or consequential damages whatsoever resulting from any (i) errors, mistakes, or inaccuracies of content; (ii) personal injury or property damage, of any nature whatsoever, resulting from the borrower’s access to and use of the website;(iii) any unauthorized access to or use of the secure servers and/or any and all personal and/or business and/or financial information stored therein; (iv) any interruption or cessation of  transmission to or from the website; (v) any bugs, viruses, trojan horses, or the like, which may be transmitted to or through the website by any third party; and/or (vi) any errors or omissions in any content or for any loss or damage of any kind incurred as a result of the use of any content posted, emailed, transmitted, or otherwise made available via the website, whether based on warranty, contract, tort, or any other legal theory, and whether or not Arena Financial Services is advised of the possibility of such damages.
+13.6       In no event shall Arena Financial Services, its directors, employees or agents, be liable for any special, incidental, indirect or consequential damages whatsoever resulting from any (i) errors, mistakes, or inaccuracies of content; (ii) personal injury or property damage, of any nature whatsoever, resulting from the borrower's access to and use of the Platform; (iii) any unauthorised access to or use of the secure servers and/or any and all personal and/or business and/or financial information stored therein; (iv) any interruption or cessation of  transmission to or from the Platform; (v) any bugs, viruses, trojan horses, or the like, which may be transmitted to or through the Platform by any third party; and/or (vi) any errors or omissions in any content or for any loss or damage of any kind incurred as a result of the use of any content posted, emailed, transmitted, or otherwise made available via the Platform, whether based on warranty, contract, tort, or any other legal theory, and whether or not Arena Financial Services is advised of the possibility of such damages.
 
-            13.7      Subject to the above and notwithstanding anything to the contrary contained in these Terms, the maximum aggregate liability (whether in contract, tort (including negligence) or equity) of Arena Financial Services to any user, regardless of the form of claim, shall be limited to the aggregate of fees, if any, paid by the user to Arena Financial Services. The  foregoing limitations of liability will apply notwithstanding the failure of essential  purpose of any limited remedy herein. This limitation of liability clause shall prevail over any conflicting or inconsistent provision contained in any of the documents /content comprising this Terms. It is up to you to take precautions to ensure that whatever you select for your use is free of such items as viruses, worms, malware,Trojan horses and other items of a destructive nature.
+            13.7      Subject to the above and notwithstanding anything to the contrary contained in these Terms, the maximum aggregate liability (whether in contract, tort (including negligence) or equity) of Arena Financial Services to any user, regardless of the form of claim, shall be limited to the aggregate of fees, if any, paid by the user to Arena Financial Services. The  foregoing limitations of liability will apply notwithstanding the failure of essential  purpose of any limited remedy herein. This limitation of liability clause shall prevail over any conflicting or inconsistent provision contained in any of the documents /content comprising this Terms. It is up to you to take precautions to ensure that whatever you select for your use is free of such items as viruses, worms, malware, Trojan horses and other items of a destructive nature.
 
 14.               COOKIES
 14.1        We aim to provide you with the information that is most relevant to you. In order to do this, our Platform deploys a "cookie", which is a technology that allows the Platform to store tokens of information (an 'identifier') in your browser, used only by this Platform.
@@ -203,25 +203,8 @@ This cookie is used to verify that the authenticated user is the one actually ma
 
 CSRF Token
 
-For the duration of the use session
+For the duration of the user session
 
-Facebook
-
-To measure ad conversions or retarget advertisements on Facebook.
-
-Third party cookie
-
-Unknown
-
-Google Analytics
-
-This cookie is used to measure the user interactions on the website.
-
- 
-
-Third party cookie
-
-2 years
 
                                                     If you do not want to receive a cookie from this Platform, you have the option of setting your browser to notify you when you receive a cookie, so that you may determine whether to accept it or not.
 

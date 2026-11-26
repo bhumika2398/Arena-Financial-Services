@@ -6,7 +6,7 @@ import { VideoBackground } from "@/components/video/VideoBackground";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Business loans, working capital, short term finance, loan against property, term loans, project funding, CGTMSE loans, invoice discounting and bank guarantees, arranged through Arena Financial Services.",
+    "Business loans, working capital, short-term finance, loan against property, term loans, project funding, CGTMSE loans, invoice discounting and bank guarantees, arranged through Arena Financial Services.",
 };
 
 export default function ServicesPage() {
@@ -20,7 +20,7 @@ export default function ServicesPage() {
             Finance for your business
           </h1>
           <p className="mt-3 max-w-2xl text-lg text-deep-100">
-            Pick a service for what it is, who it suits, its key features and the documents needed.
+            Choose a service to see what it is, who it suits, its key features and the documents needed.
           </p>
         </Container>
       </section>
