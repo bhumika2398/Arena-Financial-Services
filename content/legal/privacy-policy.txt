@@ -1,11 +1,11 @@
 PRIVACY POLICY
 1 INTRODUCTION
 
-• This Privacy Policy explains what we do with your personal data when you visit our platform, website or landing page, when your organisation registers as a member of our platform and when we provide services to your organisation through our platform, website or landing page.
+• This Privacy Policy explains what we do with your personal data when you visit our website or contact us about a loan, and when we arrange finance for your business.
 • It describes how we collect, use and process your personal data, and how, in doing so, we comply with our legal obligations to you. Your privacy is important to us, and we are committed to protecting and safeguarding your rights.
 • For the purpose of applicable data protection legislation (including but not limited to the Digital Personal Data Protection Act, 2023 (the "DPDP Act") and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (the 'Sensitive Information Rules') the company responsible for your personal data ("Arena Financial Services" or "us") is situated at #103-104, Ground Floor, Oxford Chambers, Rustum Bagh, Old Airport Road, Kodihalli, Bengaluru 560017, India.
 • In order to comply with the requirements of the Sensitive Information Rules, this Privacy Policy provides you with details of the SPDI that we may need to collect from you (including the purpose of the collection, the intended recipients of it and associated contact details).
-• If you have any questions about this Privacy Policy, or if you would like to discuss anything, please contact Arena Financial Services (ceo@arenafinance.in). If you agree to provide your consent to the collection and use of SPDI as set out, then please provide your consent by accepting digitally the terms of this Privacy Policy and Arena Financial Services' Borrower Consent.
+• If you have any questions about this Privacy Policy, or if you would like to discuss anything, please contact Arena Financial Services (ceo@arenafinance.in). If you agree to provide your consent to the collection and use of SPDI as set out, then please provide your consent by ticking the box on the enquiry form.
 • If you do not agree to provide your consent, Arena Financial Services may not be able to process your loan application.
 • We may amend this Privacy Policy from time to time. Please visit this page if you want to stay up to date as we will post any changes here. If you are dissatisfied with any aspect of our Privacy Policy, you may have legal rights which we have described below where relevant.
 
@@ -13,15 +13,13 @@ PRIVACY POLICY
 
 2 WHAT KIND OF PERSONAL INFORMATION DO WE COLLECT?
 
-If your organisation registers to use the Services provided on our platform, we need to collect and use information about you or individuals at your organisation in relation to your loan application, in the course of providing you with our Services. This information is likely to include information which is classified as Sensitive Personal Data or Information ('SPDI') under the Sensitive Information Rules.
+When you enquire about or apply for a loan through us, we need to collect and use information about you or individuals at your organisation in relation to your loan application, in the course of providing you with our Services. This information is likely to include information which is classified as Sensitive Personal Data or Information ('SPDI') under the Sensitive Information Rules.
 
 Depending on the relevant circumstances, we may collect some or all of the information listed below to help us with this:
 
 • Names of directors, executives or founders of your organisation.
 
 • Business activities of directors, executives, or founders at your organisation.
-
-• Login details.
 
 • Your name;
 
@@ -51,13 +49,13 @@ We collect your personal data in three primary ways:
 3. Personal information we collect automatically.
 
 Personal data you give to us
-• Where your organisation registers with our platform; or
-• Where your organisation uploads information about itself to our platform.
+• When you fill in the enquiry form or contact us by phone, WhatsApp or email; or
+• When you share documents with your Arena advisor.
 
 Personal data we receive from other sources
 • We may seek more information about your organisation from other sources generally by way of due diligence or other market intelligence including research and analysis of the filed accounts of your organisation.
 Personal data we collect automatically
-• When you visit our platform, we collect technical information, including the Internet protocol (IP) address used to connect your computer to the Internet, your login information, browser type and version, time zone setting, browser plug-in types and versions, operating system and platform.
+• When you visit our platform, we collect technical information, including the Internet protocol (IP) address used to connect your computer to the Internet, browser type and version, time zone setting, browser plug-in types and versions, operating system and platform.
 
 4 WHY DO WE USE YOUR PERSONAL DATA?
 
@@ -188,7 +186,7 @@ We are allowed to use your personal information where you have specifically cons
 • You have to know what you are consenting to – so we'll make sure we give you enough information;
 • You should only be asked to consent to one thing at a time – we therefore avoid "bundling" consents together so that you don't know exactly what you're agreeing to; and
 • You need to take positive and affirmative action in giving us your consent – for example, we could provide a tick box for you to check so that this requirement is met in a clear and unambiguous fashion.
-We seek your consent when you register to use our platform or website. Before giving your consent you should make sure that you read any accompanying information provided by us so that you understand exactly what you are consenting to.
+We seek your consent when you submit the enquiry form. Before giving your consent you should make sure that you read any accompanying information provided by us so that you understand exactly what you are consenting to.
 You have the right to withdraw your consent at any time, and details of how to do so can be found above in the "Right to withdraw consent" section.
 Where processing your personal data is necessary for us to carry out our obligations under our contract with you
 
